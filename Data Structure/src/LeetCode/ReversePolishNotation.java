@@ -24,7 +24,7 @@ public class ReversePolishNotation
                     case "-" -> output = value1 - value2;
                     case "*" -> output = value1 * value2;
                     case "/" -> output = value1 / value2;
-                    default -> stack.push(Integer.ParsenInt(token));
+                    //default -> stack.push(Integer.ParsenInt(token));
                 };
                 stack.push(output);
                 continue;
